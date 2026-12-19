@@ -31,7 +31,7 @@ url={https://openreview.net/forum?id=D6nH3719vZy}
 1) [Contributions](#Contributions) 
 2) [Quickstart](#quickstart)
 3) [Self-Ensemble](#self-ensemble-strategy)
-4) [Token Refinement Module (TRM)](#token-refinement-module)
+4) [Token Refinement Module (TRM)](#token-refinement-module-trm)
 5) [Training TRM](#training-trm)
 
 ## Contributions
